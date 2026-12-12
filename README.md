@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=EnterXia&style=for-the-badge&color=FF5F6D&label=PROFILE+VIEWS" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=EnterXia&style=for-the-badge&color=FF5F6D&label=VIEWS" alt="Profile views">
   <img src="https://img.shields.io/github/followers/EnterXia?style=for-the-badge&color=FFC371&labelColor=141321&label=FOLLOWERS" alt="Followers">
   <img src="https://img.shields.io/github/stars/EnterXia?style=for-the-badge&color=FF5F6D&labelColor=141321&label=STARS" alt="Stars">
 </p>
