@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/EnterXia"><img src="https://img.shields.io/badge/GitHub-EnterXia-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://blog.csdn.net/JAVAsuperGod"><img src="https://img.shields.io/badge/CSDN-JAVAsuperGod-FC5531?style=for-the-badge&logo=csdn&logoColor=white" alt="CSDN"></a>
-  <a href="mailto:1003941268@qq.com"><img src="https://img.shields.io/badge/Email-1003941268%40qq.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/EnterXia"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://blog.csdn.net/JAVAsuperGod"><img src="https://img.shields.io/badge/CSDN-FC5531?style=for-the-badge&logo=csdn&logoColor=white" alt="CSDN"></a>
+  <a href="mailto:1003941268@qq.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 > 最近：把 [Google ADK Go](https://github.com/google/adk-go) 接到 OpenAI 兼容模型上，顺手维护 [gvm](https://github.com/EnterXia/gvm) 和 [微信 Bot SDK](https://github.com/EnterXia/wechat-ilink-sdk)。
 
-<table border="0" cellspacing="0" cellpadding="0">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td width="33%" valign="top">
       <strong>后端 / Go</strong><br><br>
