@@ -54,7 +54,7 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://skillicons.dev/icons?i=go,python,rust,typescript,redis,mysql,docker,kubernetes,linux,git,github,vscode,nginx,bash,md,githubactions,prometheus,grafana,pytorch,tensorflow,sklearn,anaconda&perline=6">
+    <source media="(max-width: 600px)" srcset="https://skillicons.dev/icons?i=go%2Cpython%2Crust%2Ctypescript%2Credis%2Cmysql%2Cdocker%2Ckubernetes%2Clinux%2Cgit%2Cgithub%2Cvscode%2Cnginx%2Cbash%2Cmd%2Cgithubactions%2Cprometheus%2Cgrafana%2Cpytorch%2Ctensorflow%2Csklearn%2Canaconda&perline=6">
     <img src="https://skillicons.dev/icons?i=go,python,rust,typescript,redis,mysql,docker,kubernetes,linux,git,github,vscode,nginx,bash,md,githubactions,prometheus,grafana,pytorch,tensorflow,sklearn,anaconda&perline=11" alt="Tech stack">
   </picture>
 </p>
