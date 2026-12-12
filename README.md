@@ -1,11 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Welcome%20to%20Zou%20Yuxi's%20Profile&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Welcome%20to%20EnterXia's%20Profile&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35" />
 </div>
+
+<h1 align="center">你好，我是 Enter侠 👋</h1>
 
 <div align="center">
 
 <!-- Typing SVG Animation -->
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A9FEF7&center=true&vCenter=true&width=940&lines=Hey+there!+👋+I'm+Zou+Yuxi;Backend+Developer+%7C+Go+%7C+Python+%7C+Rust;Building+Innovative+Solutions+🚀;Always+Learning+%2C+Always+Growing+🌱)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A9FEF7&center=true&vCenter=true&width=940&lines=Hey+there!+👋+I'm+EnterXia;Backend+Developer+%7C+Go+%7C+Python+%7C+Rust;Building+Innovative+Solutions+🚀;Always+Learning%2C+Always+Growing+🌱)
 </div>
 
 <div align="center">
@@ -17,8 +19,8 @@
 
 <!-- Profile Views Counter -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=the-yex&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/the-yex?label=Followers&style=for-the-badge&color=blue" alt="followers" />
+  <img src="https://komarev.com/ghpvc/?username=EnterXia&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/EnterXia?label=Followers&style=for-the-badge&color=blue" alt="followers" />
 </p>
 
 ---
@@ -30,6 +32,7 @@ package main
 
 type Developer struct {
     Name        string
+    Handle      string
     Role        string
     Languages   []string
     Interests   []string
@@ -38,7 +41,8 @@ type Developer struct {
 
 func main() {
     me := Developer{
-        Name:        "Zou Yuxi (zouyuxi)",
+        Name:        "Enter侠",
+        Handle:      "EnterXia",
         Role:        "Backend Developer & Software Engineer",
         Languages:   []string{"Go", "Python", "Rust", "Java", "JavaScript/TypeScript"},
         Interests:   []string{"Cloud Native", "Microservices", "AI/ML", "Open Source"},
@@ -58,7 +62,8 @@ func main() {
 🌱 Deepening knowledge in **Rust** and **distributed systems**  
 💬 Ask me about **Go, Python, backend architecture, or anything tech**  
 ⚡ Fun fact: I turn ☕ into 💻  
-📫 Reach me: **[Your Email]** or connect on social platforms below
+📍 Based in **Chengdu, China**  
+📫 Reach me: **[1003941268@qq.com](mailto:1003941268@qq.com)** or connect on social platforms below
 
 </div>
 
@@ -104,20 +109,20 @@ func main() {
 
 <div align="center">
   
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=the-yex&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=the-yex&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=EnterXia&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EnterXia&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117"/>
 
 </div>
 
 <div align="center">
   
-  ![GitHub Streak](https://streak-stats.demolab.com?user=the-yex&theme=radical&hide_border=true&background=0D1117)
+  ![GitHub Streak](https://streak-stats.demolab.com?user=EnterXia&theme=radical&hide_border=true&background=0D1117)
 
 </div>
 
 <div align="center">
   
-  ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=the-yex&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Activity)
+  ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=EnterXia&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Activity)
 
 </div>
 
@@ -127,25 +132,25 @@ func main() {
 
 <div align="center">
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=the-yex&repo=gin-admin&theme=radical&hide_border=true&bg_color=0D1117)](https://github.com/the-yex/gin-admin)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=the-yex&repo=flashtext&theme=radical&hide_border=true&bg_color=0D1117)](https://github.com/the-yex/flashtext)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=EnterXia&repo=gin-admin&theme=radical&hide_border=true&bg_color=0D1117)](https://github.com/EnterXia/gin-admin)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=EnterXia&repo=flashtext&theme=radical&hide_border=true&bg_color=0D1117)](https://github.com/EnterXia/flashtext)
 
 </div>
 
 ---
 
-## � GitHub Achievements
+## 🏆 GitHub Achievements
 
 <div align="center">
 
-![Years Badge](https://img.shields.io/badge/Years%20on%20GitHub-3+-blue?style=for-the-badge&logo=github)
+![Years Badge](https://img.shields.io/badge/Years%20on%20GitHub-4+-blue?style=for-the-badge&logo=github)
 ![Projects](https://img.shields.io/badge/Active%20Projects-10+-green?style=for-the-badge&logo=github)
 ![Commits](https://img.shields.io/badge/Total%20Commits-1000+-purple?style=for-the-badge&logo=git)
 ![Code Quality](https://img.shields.io/badge/Code%20Quality-A+-brightgreen?style=for-the-badge)
 
-### � Contribution Heatmap
+### 📊 Contribution Heatmap
 
-![GitHub Contribution Grid](https://ghchart.rshah.org/A9FEF7/the-yex)
+![GitHub Contribution Grid](https://ghchart.rshah.org/A9FEF7/EnterXia)
 
 </div>
 
@@ -155,27 +160,27 @@ func main() {
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=the-yex&theme=radical" alt="Profile Summary"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EnterXia&theme=radical" alt="Profile Summary"/>
 
 </div>
 
 <div align="center">
   
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=the-yex&theme=radical" alt="Repos per Language"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=the-yex&theme=radical" alt="Most Commit Language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EnterXia&theme=radical" alt="Repos per Language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EnterXia&theme=radical" alt="Most Commit Language"/>
 
 </div>
 
 <div align="center">
   
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=the-yex&theme=radical" alt="Stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=the-yex&theme=radical" alt="Productive Time"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EnterXia&theme=radical" alt="Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=EnterXia&theme=radical" alt="Productive Time"/>
 
 </div>
 
 ---
 
-## � Tech Ecosystem
+## 🧰 Tech Ecosystem
 
 <div align="center">
 
@@ -192,7 +197,7 @@ func main() {
 
 ---
 
-## � Currently Vibing To
+## 🎧 Currently Vibing To
 
 <div align="center">
 
@@ -214,11 +219,11 @@ To enable Spotify integration:
 ## 📌 Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. 🔱 Forked [the-yex/agent_learning](https://github.com/the-yex/agent_learning) from [Haozhe-Xing/agent_learning](https://github.com/Haozhe-Xing/agent_learning)<br>
+1. 🔱 Forked [EnterXia/agent_learning](https://github.com/EnterXia/agent_learning) from [Haozhe-Xing/agent_learning](https://github.com/Haozhe-Xing/agent_learning)<br>
 2. ✔️ Closed issue [#6608](https://github.com/hindsightai/hindsight/issues/6608) in [hindsightai/hindsight](https://github.com/hindsightai/hindsight)<br>
 3. ❗️ Opened issue [#6608](https://github.com/hindsightai/hindsight/issues/6608) in [hindsightai/hindsight](https://github.com/hindsightai/hindsight)<br>
-4. ❌ Closed PR [#1](undefined) in [the-yex/hindsight](https://github.com/the-yex/hindsight)<br>
-5. 💪 Opened PR [#1](undefined) in [the-yex/hindsight](https://github.com/the-yex/hindsight)<br>
+4. ❌ Closed PR [#1](https://github.com/EnterXia/hindsight/pull/1) in [EnterXia/hindsight](https://github.com/EnterXia/hindsight)<br>
+5. 💪 Opened PR [#1](https://github.com/EnterXia/hindsight/pull/1) in [EnterXia/hindsight](https://github.com/EnterXia/hindsight)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ---
@@ -227,10 +232,9 @@ To enable Spotify integration:
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/the-yex)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:1003941268@qq.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://blog.csdn.net/JAVAsuperGod)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://blog.csdn.net/JAVAsuperGod)
+[![GitHub](https://img.shields.io/badge/GitHub-EnterXia-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EnterXia)
+[![CSDN](https://img.shields.io/badge/CSDN-JAVAsuperGod-FC5531?style=for-the-badge&logo=csdn&logoColor=white)](https://blog.csdn.net/JAVAsuperGod)
+[![Email](https://img.shields.io/badge/Email-1003941268%40qq.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:1003941268@qq.com)
 
 </div>
 
