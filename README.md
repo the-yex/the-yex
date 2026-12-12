@@ -222,8 +222,8 @@ To enable Spotify integration:
 1. 🔱 Forked [EnterXia/agent_learning](https://github.com/EnterXia/agent_learning) from [Haozhe-Xing/agent_learning](https://github.com/Haozhe-Xing/agent_learning)<br>
 2. ✔️ Closed issue [#6608](https://github.com/hindsightai/hindsight/issues/6608) in [hindsightai/hindsight](https://github.com/hindsightai/hindsight)<br>
 3. ❗️ Opened issue [#6608](https://github.com/hindsightai/hindsight/issues/6608) in [hindsightai/hindsight](https://github.com/hindsightai/hindsight)<br>
-4. ❌ Closed PR [#1](https://github.com/EnterXia/hindsight/pull/1) in [EnterXia/hindsight](https://github.com/EnterXia/hindsight)<br>
-5. 💪 Opened PR [#1](https://github.com/EnterXia/hindsight/pull/1) in [EnterXia/hindsight](https://github.com/EnterXia/hindsight)<br>
+4. ❌ Closed PR [#1](undefined) in [EnterXia/hindsight](https://github.com/EnterXia/hindsight)<br>
+5. 💪 Opened PR [#1](undefined) in [EnterXia/hindsight](https://github.com/EnterXia/hindsight)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ---
