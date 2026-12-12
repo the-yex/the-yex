@@ -120,12 +120,6 @@ func main() {
 
 </div>
 
-<div align="center">
-  
-  ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=EnterXia&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Activity)
-
-</div>
-
 ---
 
 ## 🌟 Featured Projects
@@ -175,23 +169,6 @@ func main() {
   
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EnterXia&theme=radical" alt="Stats"/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=EnterXia&theme=radical" alt="Productive Time"/>
-
-</div>
-
----
-
-## 🧰 Tech Ecosystem
-
-<div align="center">
-
-<img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" height="65" />
-<img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="65" height="65" />
-<img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" />
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="65" height="65" />
-<img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" alt="icon" width="65" height="65" />
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="65" height="65" />
-<img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="icon" width="65" height="65" />
-<img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="65" height="65" />
 
 </div>
 
