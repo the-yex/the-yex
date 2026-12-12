@@ -53,7 +53,10 @@
 <h2 align="center">02 / 技能与工具</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,python,rust,typescript,redis,mysql,docker,kubernetes,linux,git,github,vscode,nginx,bash,md,githubactions,prometheus,grafana,pytorch,tensorflow,sklearn,anaconda&perline=11" alt="Tech stack">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://skillicons.dev/icons?i=go,python,rust,typescript,redis,mysql,docker,kubernetes,linux,git,github,vscode,nginx,bash,md,githubactions,prometheus,grafana,pytorch,tensorflow,sklearn,anaconda&perline=6">
+    <img src="https://skillicons.dev/icons?i=go,python,rust,typescript,redis,mysql,docker,kubernetes,linux,git,github,vscode,nginx,bash,md,githubactions,prometheus,grafana,pytorch,tensorflow,sklearn,anaconda&perline=11" alt="Tech stack">
+  </picture>
 </p>
 
 <h2 align="center">03 / 精选项目</h2>
