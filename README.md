@@ -7,10 +7,6 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=FF5F6D&center=true&vCenter=true&width=700&height=40&lines=%E5%90%8E%E7%AB%AF%E5%B7%A5%E7%A8%8B%E5%B8%88+%C2%B7+%E6%88%90%E9%83%BD;Go+%2F+Python+%2F+Rust+%2F+TypeScript;AI+Agents+%C2%B7+RAG+%C2%B7+MCP;%E6%8A%8A%E9%87%8D%E5%A4%8D%E7%9A%84%E4%BA%8B%E4%BA%A4%E7%BB%99%E8%84%9A%E6%9C%AC%E3%80%82" alt="Typing SVG"></a>
-</p>
-
-<p align="center">
   <a href="https://github.com/EnterXia"><img src="https://img.shields.io/badge/GitHub-EnterXia-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://blog.csdn.net/JAVAsuperGod"><img src="https://img.shields.io/badge/CSDN-JAVAsuperGod-FC5531?style=for-the-badge&logo=csdn&logoColor=white" alt="CSDN"></a>
   <a href="mailto:1003941268@qq.com"><img src="https://img.shields.io/badge/Email-1003941268%40qq.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
