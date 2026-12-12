@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/cover-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/cover-light.svg">
-    <img src="./assets/cover-light.svg" width="100%" alt="Enter侠 · Go / AI Agents / WeChat Bots">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cover-dark-v2.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cover-light-v2.svg">
+    <img src="./assets/cover-light-v2.svg" width="100%" alt="Enter侠 · Go / AI Research / AI Agents / WeChat Bots">
   </picture>
 </p>
 
@@ -21,7 +21,7 @@
 <h2 align="center">01 / 关于我</h2>
 
 <p align="center">
-  Go 后端工程师，白天写服务，晚上写能自己干活的小工具。<br>
+  Go 后端工程师、AI 研究员，白天写服务，晚上做 Agent 和模型实验。<br>
   最近在把 Agent 接到微信、版本管理和真实研发流程里。
 </p>
 
@@ -36,10 +36,10 @@
       高并发 · 微信机器人
     </td>
     <td width="33%" valign="top">
-      <strong>AI Agent</strong><br><br>
-      ADK-Go · RAG · MCP<br>
-      OpenAI 兼容 · 多智能体<br>
-      工具调用 · 评测
+      <strong>AI 研究 / Agent</strong><br><br>
+      LLM · Agent · RAG<br>
+      评测 · 上下文工程<br>
+      工具调用 · 多智能体
     </td>
     <td width="33%" valign="top">
       <strong>开源 / 写作</strong><br><br>
@@ -53,7 +53,7 @@
 <h2 align="center">02 / 技能与工具</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,python,rust,typescript,redis,mysql,docker,kubernetes,linux,git,github,vscode,nginx,bash,md,githubactions,prometheus,grafana&perline=9" alt="Tech stack">
+  <img src="https://skillicons.dev/icons?i=go,python,rust,typescript,redis,mysql,docker,kubernetes,linux,git,github,vscode,nginx,bash,md,githubactions,prometheus,grafana,pytorch,tensorflow,sklearn,anaconda&perline=11" alt="Tech stack">
 </p>
 
 <h2 align="center">03 / 精选项目</h2>
